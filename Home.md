@@ -11,3 +11,24 @@ It's important that what you see in Gutenberg is what you get on a published pag
   }
 }
 ```
+
+## Customizing Gutenberg Font Families
+
+Similar to how the Ant Design tokens work, to customize the font family options, update/create the theme's `theme.json`:
+
+```
+{
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+          "slug": "system-fonts",
+          "name": "System fonts"
+        }
+      ]
+    }
+  }
+}
+
+```
